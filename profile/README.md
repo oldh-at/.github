@@ -1,4 +1,8 @@
-One-time pad (OTP) encryption is the only cipher mathematically proven to be perfectly secure (also called "information-theoretic security").
+# oldh.at
+
+oldh.at is a One-time pad (OTP) encryption framework.
+
+OTP encryption is the only cipher mathematically proven to be perfectly secure (also called "information-theoretic security").
 
 A one-time pad works by XORing each bit of plaintext with a truly random key of equal length. If the key is:
 
@@ -7,7 +11,7 @@ A one-time pad works by XORing each bit of plaintext with a truly random key of 
 * Never reused
 * Kept completely secret
 
-…then the ciphertext reveals zero information about the plaintext. 
+-then the ciphertext reveals zero information about the plaintext. 
 
 Every possible message of that length is equally likely, so even with infinite computing power, an attacker cannot do better than guessing.
 
