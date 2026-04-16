@@ -2,7 +2,7 @@
 
 oldh.at is a one-time pad (OTP) encryption framework.
 
-OTP encryption is the only cipher mathematically proven to be perfectly secure (also called "information-theoretic security").
+OTP encryption is the only cipher mathematically proven to be perfectly secure.
 
 A one-time pad works by XORing each bit of plaintext with a truly random key of equal length. 
 
