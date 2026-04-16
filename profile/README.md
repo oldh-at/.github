@@ -1,6 +1,6 @@
 # oldh.at
 
-oldh.at is a One-time pad (OTP) encryption framework.
+oldh.at is a one-time pad (OTP) encryption framework.
 
 OTP encryption is the only cipher mathematically proven to be perfectly secure (also called "information-theoretic security").
 
